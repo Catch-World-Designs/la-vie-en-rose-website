@@ -45,18 +45,18 @@ export function Header({ path }: { path: string }) {
 
   const linkClass = (to: string) =>
     cn(
-      "relative flex h-11 items-center gap-1 rounded-full px-3.5 text-[15px] font-medium tracking-wide transition-colors duration-200 hover:text-wine-700",
+      "relative flex h-11 items-center gap-1 px-4 font-display text-[18px] font-medium tracking-wide transition-colors duration-200 hover:text-wine-700",
       isActive(path, to) ? "text-wine-700" : "text-ink-700",
     );
 
   return (
     <header
       className={cn(
-        "sticky top-0 z-40 border-b bg-cream transition-[box-shadow,border-color] duration-300",
+        "sticky top-0 z-40 border-b bg-white transition-[box-shadow,border-color] duration-300",
         scrolled ? "border-blush-200 shadow-[0_10px_30px_-18px_rgba(61,21,31,0.35)]" : "border-blush-100",
       )}
     >
-      <Container className="flex h-[76px] items-center justify-between gap-4 lg:gap-6">
+      <Container className="flex h-[66px] items-center justify-between gap-4 lg:gap-6">
         <Logo />
 
         <nav aria-label="Primary" className="hidden items-center gap-1 lg:flex">

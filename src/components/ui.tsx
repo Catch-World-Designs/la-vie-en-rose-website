@@ -22,7 +22,7 @@ const BUTTON_BASE =
   "inline-flex shrink-0 cursor-pointer select-none items-center justify-center gap-2 whitespace-nowrap rounded-full font-medium tracking-wide transition-all duration-200 ease-out active:scale-[0.97] disabled:pointer-events-none disabled:opacity-50";
 
 const BUTTON_VARIANTS: Record<Variant, string> = {
-  primary: "bg-wine-600 text-white shadow-button hover:-translate-y-0.5 hover:bg-wine-700 active:translate-y-0 active:bg-wine-800",
+  primary: "bg-wine-600 text-white shadow-button hover:bg-wine-700 active:bg-wine-800",
   outline: "border border-wine-600/50 bg-transparent text-wine-700 hover:border-wine-600 hover:bg-wine-600 hover:text-white",
   ghost: "text-wine-700 hover:bg-wine-50",
   dark: "bg-ink-900 text-cream hover:bg-ink-800",
@@ -31,9 +31,9 @@ const BUTTON_VARIANTS: Record<Variant, string> = {
 };
 
 const BUTTON_SIZES: Record<BtnSize, string> = {
-  sm: "h-10 px-5 text-[13px]",
-  md: "h-12 px-7 text-sm",
-  lg: "h-14 px-9 text-[15px]",
+  sm: "h-9 px-5 text-[12px]",
+  md: "h-11 px-7 text-[13px]",
+  lg: "h-12 px-8 text-[14px]",
 };
 
 interface ButtonProps {
@@ -128,7 +128,7 @@ export function Eyebrow({ children, className, light }: { children: ReactNode; c
   return (
     <p
       className={cn(
-        "mb-3 flex items-center gap-2 text-[12px] font-medium uppercase tracking-[0.24em]",
+        "mb-3 flex items-center gap-2 text-[11px] font-semibold uppercase tracking-[0.26em]",
         light ? "text-blush-200" : "text-wine-600",
         className,
       )}

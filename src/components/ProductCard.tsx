@@ -23,19 +23,14 @@ export function ProductCard({
 
   return (
     <Reveal delay={delay} className={cn("group flex", className)}>
-      <article className="relative flex w-full flex-col overflow-hidden rounded-2xl border border-blush-200 bg-white shadow-card transition-all duration-300 ease-out hover:-translate-y-1 hover:shadow-lift">
-        <Link to={to} className="relative block aspect-square overflow-hidden bg-blush-100" aria-label={product.name}>
+      <article className="relative flex w-full flex-col overflow-hidden rounded-md bg-white shadow-card transition-all duration-300 ease-out hover:-translate-y-0.5">
+        <Link to={to} className="relative block aspect-[4/5] overflow-hidden bg-blush-100" aria-label={product.name}>
           <img
             src={product.image}
             alt={product.alt}
             loading="lazy"
             className="size-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.06]"
           />
-          {product.badge && (
-            <span className="absolute left-3 top-3 rounded-full bg-cream/95 px-3 py-1 text-[12px] font-semibold text-wine-700 shadow-sm">
-              {product.badge}
-            </span>
-          )}
         </Link>
         <button
           type="button"
@@ -44,24 +39,20 @@ export function ProductCard({
           aria-label={wished ? `Remove ${product.name} from wishlist` : `Save ${product.name} to wishlist`}
           title={wished ? "Remove from wishlist" : "Save to wishlist"}
           className={cn(
-            "absolute right-3 top-3 flex size-10 cursor-pointer items-center justify-center rounded-full bg-white/90 shadow-sm backdrop-blur transition-all duration-200 hover:scale-110 active:scale-95",
+            "absolute right-2.5 top-2.5 flex size-8 cursor-pointer items-center justify-center rounded-full bg-white/90 shadow-sm backdrop-blur transition-all duration-200 hover:scale-110 active:scale-95",
             wished ? "text-wine-600" : "text-ink-600 hover:text-wine-600",
           )}
         >
-          <Heart className="size-[18px]" fill={wished ? "currentColor" : "none"} strokeWidth={1.8} />
+          <Heart className="size-4" fill={wished ? "currentColor" : "none"} strokeWidth={1.8} />
         </button>
 
         {compact ? (
           <div className="flex flex-1 flex-col p-3 sm:p-3.5">
-            <div className="flex items-center gap-1.5 text-[12px] text-ink-500">
-              <Stars value={product.rating} size={12} />
-              <span className="tabular-nums">{product.rating.toFixed(1)}</span>
-            </div>
-            <Link to={to} className="mt-1.5 font-display text-[17px] leading-tight text-ink-900 transition-colors hover:text-wine-700 sm:text-[18px]">
+            <Link to={to} className="font-display text-[19px] font-semibold leading-tight text-ink-900 transition-colors hover:text-wine-700">
               {product.name}
             </Link>
-            <span className="mt-auto pt-3 font-display text-[19px] tabular-nums text-wine-800">{formatPrice(product.price)}</span>
-            <Button size="sm" full className="mt-2.5 px-3" onClick={() => addItem(product.slug)}>
+            <span className="mt-1 text-[12px] tabular-nums text-wine-800">{formatPrice(product.price)}.00</span>
+            <Button size="sm" full className="mt-3 px-3" onClick={() => addItem(product.slug)}>
               Add to Cart
             </Button>
           </div>
@@ -99,7 +90,7 @@ export function ProductMini({ product }: { product: Product }) {
   return (
     <Link
       to={to}
-      className="group flex items-center gap-3 rounded-xl border border-blush-200 bg-white p-2 pr-4 transition-all duration-200 hover:-translate-y-0.5 hover:border-wine-300 hover:shadow-card"
+      className="group flex items-center gap-3 rounded-md border border-blush-200 bg-white p-2 pr-4 transition-all duration-200 hover:-translate-y-0.5 hover:border-wine-300 hover:shadow-card"
     >
       <img src={product.image} alt={product.alt} loading="lazy" className="size-16 shrink-0 rounded-lg object-cover" />
       <span className="min-w-0 flex-1">

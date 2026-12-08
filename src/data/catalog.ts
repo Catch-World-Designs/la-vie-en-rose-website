@@ -300,56 +300,6 @@ export const ADDONS: { id: string; name: string; price: number; note: string }[]
 ];
 
 /* ------------------------------------------------------------------ */
-/* Testimonials                                                        */
-/* ------------------------------------------------------------------ */
-
-export interface Testimonial {
-  name: string;
-  detail: string;
-  quote: string;
-  rating: number;
-}
-
-export const TESTIMONIALS: Testimonial[] = [
-  {
-    name: "Sarah M.",
-    detail: "Anniversary delivery",
-    quote: "Absolutely stunning flowers! The bouquet was even more beautiful in person. Highly recommend.",
-    rating: 5,
-  },
-  {
-    name: "Jessica T.",
-    detail: "Birthday bouquet",
-    quote: "The best flower shop in town! Amazing service, quality and attention to detail. Will definitely order again!",
-    rating: 5,
-  },
-  {
-    name: "David R.",
-    detail: "Valentine’s Day roses",
-    quote: "Such a romantic and elegant arrangement. My partner loved it! Thank you for making our day extra special.",
-    rating: 5,
-  },
-  {
-    name: "Maya K.",
-    detail: "Wedding florals",
-    quote: "Our bridal bouquets were exactly what we dreamed of. Fresh, fragrant and beautifully arranged down to the last stem.",
-    rating: 5,
-  },
-  {
-    name: "Michael B.",
-    detail: "Same-day delivery",
-    quote: "Same-day delivery saved me! The roses arrived by noon and looked gorgeous. Great communication, too.",
-    rating: 5,
-  },
-  {
-    name: "Robert H.",
-    detail: "Get-well bouquet",
-    quote: "I sent a gift bouquet to a friend and she called me in tears of joy. Thoughtful wrapping and a lovely handwritten card.",
-    rating: 5,
-  },
-];
-
-/* ------------------------------------------------------------------ */
 /* Gallery                                                             */
 /* ------------------------------------------------------------------ */
 
